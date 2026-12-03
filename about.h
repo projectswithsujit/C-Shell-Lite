@@ -8,8 +8,6 @@ const char *ABOUT_TEXT =
 "\n"
 "We are BIT 2082 1st semester students at Birgunj Public College.\n"
 "This basic CLI is our project made using C language.\n"
-"\n"
-"Guided by - Er. Jaikishan Sahani (Academic Coordinator & Program Head)\n"
-"            Er. Ajit Prakash Yadav (Project Supervisor)\n";
+"\n";
 
 #endif
