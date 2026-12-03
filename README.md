@@ -14,11 +14,6 @@ The project aims to simulate a basic command-line environment while exploring fu
 - **Sujit Mishra**
 - **Aalok Kumar Barnawal**
 
-## Project Guidance
-
-- **Er. Jaikishan Sahani** – Academic Coordinator & Program Head
-- **Er. Ajit Prakash Yadav** – Project Supervisor
-
 ## Project Details
 
 - **Project Name:** C-Shell Lite
