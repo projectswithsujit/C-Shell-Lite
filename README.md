@@ -11,8 +11,8 @@ The project aims to simulate a basic command-line environment while exploring fu
 
 ## Project Team
 
-- **Sujit Mishra** (311442)
-- **Aalok Kumar Barnawal** (311428)
+- **Sujit Mishra**
+- **Aalok Kumar Barnawal**
 
 ## Project Guidance
 
